@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexaShop - Air Force 1 X</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet">
+
+</head>
+<body>
+<div class="page-style-1">
+
+<div class="page-style-2">Livraison offerte dès 100 $ · Nouvelle collection de printemps</div>
+
+<header class="page-style-3">
+<a href="index.html" class="page-style-4">Hexashop</a>
+<nav class="page-style-5">
+<a href="index.html" class="page-style-6">Accueil</a><a href="#" class="page-style-6">Femmes</a><a href="#" class="page-style-6">Hommes</a><a href="#" class="page-style-6">Enfants</a><a href="products.html" class="page-style-74">Produits</a><a href="#contact" class="page-style-6">Contact</a>
+</nav>
+<a href="#" class="page-style-7">Panier (0)</a>
+</header>
+
+<section class="page-style-93">
+<div class="page-style-94"><a href="index.html">Accueil</a> &nbsp;/&nbsp; <a href="products.html">Produits</a> &nbsp;/&nbsp; <span class="page-style-77">Air Force 1 X</span></div>
+
+<div class="page-style-95">
+
+<div class="page-style-96">
+<img src="/assets/images/single-product-01.jpg" alt="Basket blanche à talon noir, vue de profil" class="page-style-97">
+<div class="page-style-98">
+<img src="/assets/images/single-product-02.jpg" alt="Basket portée avec un pantalon beige" class="page-style-99">
+<img src="/assets/images/men-02.jpg" alt="Homme en veste en jean et baskets blanches" class="page-style-99">
+</div>
+</div>
+
+<div class="page-style-100">
+<span class="page-style-10">Hommes</span>
+<h1 class="page-style-101">Air Force <em>1 X</em></h1>
+<span class="page-style-102">$90.00</span>
+<p class="page-style-103">Une basket basse blanche, un contrepoint noir au talon et à la semelle. Simple à porter, facile à associer.</p>
+
+<div class="page-style-104">
+<div class="page-style-105">
+<span class="page-style-106">Quantité</span>
+<div class="page-style-107">
+<button type="button" id="dec" aria-label="Diminuer la quantité" class="page-style-108">−</button>
+<span id="qty" class="page-style-109">1</span>
+<button type="button" id="inc" aria-label="Augmenter la quantité" class="page-style-108">+</button>
+</div>
+</div>
+<div class="page-style-110"><span>Total</span><b id="total" class="page-style-111">$90.00</b></div>
+<button type="button" class="page-style-112">Ajouter au panier</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="page-style-113">
+<div class="page-style-114">
+<h2 class="page-style-115">Vous aimerez <em class="page-style-59">aussi.</em></h2>
+<a href="products.html" class="page-style-116">Tous les produits</a>
+</div>
+<div class="page-style-117">
+<a href="single-product.html" class="page-style-86"><img src="/assets/images/men-01.jpg" alt="Classic Spring" class="page-style-42"><span class="page-style-43"><span class="page-style-118">Classic Spring</span><span class="page-style-45">$120.00</span></span></a>
+<a href="single-product.html" class="page-style-86"><img src="/assets/images/men-03.jpg" alt="Love Nana '20" class="page-style-42"><span class="page-style-43"><span class="page-style-118">Love Nana ‘20</span><span class="page-style-45">$150.00</span></span></a>
+<a href="single-product.html" class="page-style-86"><img src="/assets/images/women-01.jpg" alt="New Green Jacket" class="page-style-42"><span class="page-style-43"><span class="page-style-118">New Green Jacket</span><span class="page-style-45">$75.00</span></span></a>
+</div>
+</section>
+
+<footer id="contact" class="page-style-65">
+<div class="page-style-66">
+<div class="page-style-29"><span class="page-style-67">Hexashop</span><p class="page-style-68">16501 Collins Ave, Sunny Isles Beach, FL 33160, United States</p><p class="page-style-69">hexashop@company.com<br>010-020-0340</p></div>
+<div class="page-style-70"><b class="page-style-71">Boutique</b><a href="#" class="page-style-72">Femmes</a><a href="#" class="page-style-72">Hommes</a><a href="#" class="page-style-72">Enfants</a></div>
+<div class="page-style-70"><b class="page-style-71">Liens utiles</b><a href="index.html" class="page-style-72">Accueil</a><a href="#" class="page-style-72">À propos</a><a href="#" class="page-style-72">Aide</a><a href="#" class="page-style-72">Contact</a></div>
+<div class="page-style-70"><b class="page-style-71">Horaires</b><span>Tous les jours<br>07:30 - 21:30</span><span>North Miami Beach</span></div>
+</div>
+<div class="page-style-73">Copyright © 2022 HexaShop Co., Ltd. Tous droits réservés. Design d'origine : TemplateMo.</div>
+</footer>
+
+</div>
+<script>
+(function(){
+  var q=1,price=90;
+  var qty=document.getElementById('qty'),total=document.getElementById('total');
+  function maj(){qty.textContent=q;total.textContent='$'+(price*q).toFixed(2);}
+  document.getElementById('dec').addEventListener('click',function(){q=Math.max(1,q-1);maj();});
+  document.getElementById('inc').addEventListener('click',function(){q=Math.min(99,q+1);maj();});
+})();
+</script>
+</body>
+</html>
