@@ -34,8 +34,8 @@ Une ligne par étape de la partie 1 (étapes 0 à 3). Le statut prend l'une des 
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |Kanto |IA |Terminer | |
-| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base |Sariaka |IA |en cours  | |
+| 0 | Installation FlightPHP, layout, header, footer, extraction du CSS (`style.css`), chemins `/assets/images` |Kanto |IA |Terminer | etape 0|
+| 1 | Table `categorie`, menu, bande, vignettes et footer issus de la base |Sariaka |IA |en cours  | etape 1 |
 | 2 | Table `produit`, page `/produits` et filtre par catégorie, nouveautés de l'accueil | Kanto|IA  |a faire  | |
 | 3 | Fiche produit dynamique (prix, quantité et total), produits similaires |Sariaka | IA |a faire  | |
 
@@ -48,8 +48,8 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 17/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu et vignettes de l'accueil en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php`, `app/views/home.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
+| 17/12/2026|9:15 |10:41 |RABEMAROKOTO Kanto  |0 | instation de FlightPhp et extraction et separation des fichiers , changement du chemin des images | index.html ,composer.json , composer.lock|`etape 0` | ok|
+|17/12/2026 | 11:32| | Sariaka Jaona | | | | | |
 | | | | | | | | | |
 
 ---
